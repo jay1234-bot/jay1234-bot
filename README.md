@@ -1,176 +1,349 @@
-<div align="center">
+<!-- ============================================================ -->
+<!--  KRISHAN — PREMIUM MINIMAL PROFILE                            -->
+<!--  One-time setup: .github/workflows/snake.yml (code below)     -->
+<!-- ============================================================ -->
 
-<!-- ================= ANIMATED HEADER BANNER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:F0F6FF,100:E8F0FE&height=260&section=header&text=Hi%20There,%20I'm%20Krishan&fontSize=46&fontColor=0A2540&animation=fadeIn&fontAlignY=40&desc=Crafting%20clean%20code%20%7C%20Building%20for%20the%20web&descAlignY=58&descSize=18&descColor=2563EB" width="100%"/>
-
-<!-- ================= TYPING SVG ================= -->
-<a href="https://github.com/jay1234-bot">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&random=false&width=650&height=60&lines=Full-Stack+Developer+%E2%9A%A1;Open-Source+Enthusiast+%F0%9F%8C%90;Always+Shipping+Something+New+%F0%9F%9A%80;Welcome+to+my+Profile+%E2%9C%A8" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A0A&height=54&text=KRISHAN%20%C2%B7%20FULL-STACK%20DEVELOPER&fontSize=15&fontColor=FFFFFF&fontAlignY=56&animation=fadeIn" width="100%" alt="Top Bar" />
 
 <br/>
+<br/>
 
-<!-- ================= SOCIAL BADGES ================= -->
 <p align="center">
-  <a href="https://instagram.com/wtf.coder_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-wtf.coder__-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=ffffff&color=E4405F" />
-  </a>
-  <a href="https://x.com/krishancode" target="_blank">
-    <img src="https://img.shields.io/badge/X-%40krishancode-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=ffffff&color=000000" />
-  </a>
-  <a href="https://discord.com/users/krishan_1919" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-krishan__1919-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=ffffff&color=5865F2" />
-  </a>
-  <a href="https://github.com/jay1234-bot" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-jay1234--bot-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=ffffff&color=181717" />
-  </a>
+  <img src="https://github.com/jay1234-bot.png?size=240" width="128" alt="Krishan" />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=jay1234-bot&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
+<p align="center"><sub>HELLO, I'M</sub></p>
 
-</div>
+<h1 align="center">Krishan</h1>
+
+<p align="center"><b>Full-Stack Developer &amp; App Developer</b></p>
+
+<p align="center">
+  I design and build clean, complete digital products —<br/>
+  from the interface people see to the systems underneath.
+</p>
 
 <br/>
 
-<!-- ================= ABOUT ME ================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,100:F0F6FF&height=2&width=100%" width="100%"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=111827&center=true&vCenter=true&width=820&height=36&lines=Full-Stack+Developer%3BReact+%7C+Node.js+%7C+Flutter+%7C+Kotlin%3BDesigning+and+building+digital+products" width="820" alt="Typing Animation" />
+</p>
 
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Eyes.png" width="28"/>
-  About Me
-</h2>
+<br/>
 
-<table align="center" width="92%" style="border-collapse:collapse;">
-  <tr>
-    <td width="60%" valign="top">
-      <br/>
+<p align="center">
+  <a href="https://www.instagram.com/wtf.coder_">Instagram ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://discord.com/users/krishan_1919">Discord ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/krishancode">X ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/jay1234-bot">GitHub ↗</a>
+</p>
 
-&nbsp;&nbsp;🔭&nbsp; I'm currently building clean, modern, performance-first web projects<br/><br/>
-&nbsp;&nbsp;🌱&nbsp; I'm constantly leveling up my skills in full-stack development<br/><br/>
-&nbsp;&nbsp;⚡&nbsp; I love turning simple ideas into polished, premium-feeling products<br/><br/>
-&nbsp;&nbsp;🎯&nbsp; 2026 Goal &nbsp;→&nbsp; Ship more open-source, write cleaner code<br/><br/>
-&nbsp;&nbsp;💬&nbsp; Ask me about&nbsp; JavaScript • React • UI/UX • Automation<br/><br/>
-&nbsp;&nbsp;📫&nbsp; Reach me through any of the socials above — I reply fast<br/><br/>
+<p align="center">
+  <sub>● Available for projects &amp; collaborations — India, working worldwide</sub>
+</p>
 
-  </td>
-    <td width="40%" align="center">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="180"/>
-    </td>
-  </tr>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jay1234-bot&label=Profile%20views&color=111827&labelColor=E5E7EB&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/jay1234-bot?style=flat-square&color=111827&labelColor=E5E7EB" alt="Followers" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+<h2>01 — About</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+
+<p>A <b>full-stack and mobile developer</b> focused on building complete products — not fragments.</p>
+
+<p>My work spans modern web applications, cross-platform mobile apps, backend APIs, and the databases that connect them.</p>
+
+<p>I care about three things in every project:</p>
+
+<ul>
+<li><b>Clarity</b> — interfaces that are obvious without instructions</li>
+<li><b>Craft</b> — detail, spacing, typography, motion</li>
+<li><b>Completeness</b> — frontend, backend, data, deployment</li>
+</ul>
+
+<p>Currently building, learning system design, and shipping consistently.</p>
+
+</td>
+<td width="42%" valign="top">
+
+<pre>
+NAME      Krishan
+ROLE      Full-Stack &amp; App Developer
+LOCATION  India
+FOCUS     Web · Mobile · Backend
+STACK     React · Node.js · Flutter
+          Kotlin · PostgreSQL
+STATUS    Open to projects
+</pre>
+
+</td>
+</tr>
 </table>
 
 <br/>
 
-<!-- ================= TECH STACK ================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F0F6FF,100:FFFFFF&height=2&width=100%" width="100%"/>
-
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="28"/>
-  Tech Stack
-</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,tailwind,bootstrap,figma&theme=light" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,mongodb,mysql,postgres,firebase,git,github,vscode,linux,docker&theme=light" />
-
-</div>
-
-<p align="center"><sub>⭐ Swap the icon codes above anytime — grab more at <code>skillicons.dev</code></sub></p>
+---
 
 <br/>
 
-<!-- ================= GITHUB STATS ================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,100:F0F6FF&height=2&width=100%" width="100%"/>
+<h2>02 — What I Do</h2>
 
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="28"/>
-  GitHub Analytics
-</h2>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=jay1234-bot&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=2563EB&icon_color=2563EB&text_color=24292F&ring_color=2563EB&include_all_commits=true&count_private=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay1234-bot&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=2563EB&text_color=24292F&langs_count=10" width="38%" />
+| # | Service | Description | Core Technologies |
+|---|---|---|---|
+| 01 | **Web Development** | Fast, responsive, modern web applications and dashboards | React · Next.js · TypeScript · Tailwind |
+| 02 | **Mobile Apps** | Cross-platform and native-quality Android experiences | Flutter · Dart · Kotlin |
+| 03 | **Backend & APIs** | Secure, scalable server-side systems and integrations | Node.js · Express · FastAPI · Django |
+| 04 | **Data & Cloud** | Database design, storage, and deployment | PostgreSQL · MongoDB · Firebase · Docker |
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jay1234-bot&theme=default&hide_border=true&background=FFFFFF&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=6B7280" width="60%" />
-
-</div>
+---
 
 <br/>
 
-<!-- ================= TROPHIES ================= -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="28"/>
-  Trophy Room
-</h2>
+<h2>03 — Technologies</h2>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jay1234-bot&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=10&title.color=2563EB&rank.color=2563EB&ranks=S,SS,SSS,A++,A+,A,B" />
-</div>
+<h3>Languages</h3>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,kotlin,dart,php,swift&theme=light&perline=10" height="50" alt="Languages" />
 
 <br/>
 
-<!-- ================= ACTIVITY GRAPH ================= -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Sparkles.png" width="28"/>
-  Contribution Activity
-</h2>
+<h3>Frontend</h3>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jay1234-bot&theme=minimal&hide_border=true&bg_color=FFFFFF&color=24292F&line=2563EB&point=2563EB&area=true&area_color=2563EB" width="92%" />
-</div>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,bootstrap,figma&theme=light&perline=7" height="50" alt="Frontend" />
 
 <br/>
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Nature/Snake.png" width="28"/>
-  Contribution Snake
-</h2>
+<h3>Backend</h3>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake.svg" width="92%" />
-  </picture>
-</div>
-
-<p align="center"><sub>👉 See the setup note at the bottom to activate this animation on your own repo</sub></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,php,java,postman&theme=light&perline=8" height="50" alt="Backend" />
 
 <br/>
 
-<!-- ================= QUOTE ================= -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default&bg_color=FFFFFF&text_color=2563EB&quote=Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it%2C%20it%E2%80%99s%20bad." width="60%"/>
-</div>
+<h3>Mobile</h3>
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,swift,java&theme=light&perline=6" height="50" alt="Mobile" />
 
 <br/>
 
-<!-- ================= CONNECT ================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F0F6FF,100:FFFFFF&height=2&width=100%" width="100%"/>
+<h3>Data</h3>
 
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Waving%20Hand.png" width="28"/>
-  Let's Connect
-</h2>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,supabase,redis,sqlite&theme=light&perline=7" height="50" alt="Databases" />
+
+<br/>
+
+<h3>Cloud & Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,vercel,netlify,cloudflare,linux&theme=light&perline=7" height="50" alt="Cloud" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,androidstudio&theme=light&perline=7" height="50" alt="Tools" />
+
+<br/>
+
+<details>
+<summary><b>Full technology list</b></summary>
+
+<br/>
+
+| Area | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Bootstrap, Vite |
+| Backend | Node.js, Express, Python, FastAPI, Django, Flask, PHP, REST APIs, authentication |
+| Mobile | Flutter, Dart, Kotlin, Android Studio, Java, Swift |
+| Databases | PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Redis, SQLite |
+| Cloud & DevOps | AWS, Google Cloud, Docker, Vercel, Netlify, Cloudflare, Linux |
+| Tools | Git, GitHub, VS Code, Figma, Postman, npm |
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+<h2>04 — Principles</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+<b>Design first</b>
+
+<p><sub>Good software begins with how it feels to use. Layout, hierarchy, and motion are features — not decoration.</sub></p>
+
+</td>
+<td width="33%" valign="top">
+
+<b>Build complete systems</b>
+
+<p><sub>Interface, API, database, and deployment considered together, so nothing breaks at the seams.</sub></p>
+
+</td>
+<td width="33%" valign="top">
+
+<b>Ship &amp; iterate</b>
+
+<p><sub>Real products improve in public. Build, release, listen, refine — repeat.</sub></p>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+<br/>
+
+<h2>05 — Journey</h2>
+
+| Stage | Focus | Outcome |
+|---|---|---|
+| 01 | **Foundations** — HTML, CSS, JavaScript, Git | Building real interfaces |
+| 02 | **Frontend** — React, TypeScript, Tailwind | Premium, responsive products |
+| 03 | **Backend** — Node.js, APIs, databases | Complete web systems |
+| 04 | **Mobile** — Flutter, Dart, Kotlin | Apps beyond the browser |
+| 05 | **Builder mode** — system design, cloud, Docker | End-to-end product development |
+
+<br/>
+
+---
+
+<br/>
+
+<details>
+<summary><h2>06 — GitHub Analytics</h2></summary>
+
+<br/>
+
+<table align="center" width="100%">
+<tr>
+<td align="center" width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=jay1234-bot&show_icons=true&hide_border=false&border_color=E5E7EB&bg_color=FFFFFF&title_color=0A0A0A&icon_color=0A0A0A&text_color=666666&count_private=true" width="100%" alt="GitHub Stats" />
+</td>
+<td align="center" width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay1234-bot&layout=compact&hide_border=false&border_color=E5E7EB&bg_color=FFFFFF&title_color=0A0A0A&text_color=666666&custom_title=Languages" width="100%" alt="Top Languages" />
+</td>
+</tr>
+</table>
+
+<br/>
 
 <p align="center">
-  <a href="https://instagram.com/wtf.coder_"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
-  <a href="https://x.com/krishancode"><img src="https://img.shields.io/badge/-X%20(Twitter)-000000?style=flat-square&logo=x&logoColor=white"/></a>
-  <a href="https://discord.com/users/krishan_1919"><img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white"/></a>
+  <img src="https://streak-stats.demolab.com/?user=jay1234-bot&hide_border=false&background=FFFFFF&border=E5E7EB&stroke=E5E7EB&ring=111827&fire=111827&currStreakNum=111827&sideNums=666666&currStreakLabel=111827&sideLabels=666666&dates=999999" width="78%" alt="GitHub Streak" />
 </p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8F0FE,50:F0F6FF,100:FFFFFF&height=160&section=footer&animation=fadeIn" width="100%"/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jay1234-bot&theme=github-light&hide_border=true&bg_color=FFFFFF&color=111827&line=111827&point=111827&area=true&custom_title=Contributions" width="96%" alt="Activity Graph" />
+</p>
 
-<i>Thanks for stopping by — ⭐ star a repo if something here was useful!</i>
+</details>
 
-</div>
+<br/>
+
+---
+
+<br/>
+
+<h2>07 — Contribution Snake</h2>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake.svg" />
+<img src="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake.svg" width="96%" alt="Contribution Snake" />
+</picture>
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+<h2>08 — Currently</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+<b>Building</b>
+
+<p><sub>Production-ready web and mobile products, dashboards, and APIs.</sub></p>
+
+</td>
+<td width="33%" valign="top">
+
+<b>Learning</b>
+
+<p><sub>System design, performance optimization, Docker, AWS, and CI/CD.</sub></p>
+
+</td>
+<td width="33%" valign="top">
+
+<b>Goal</b>
+
+<p><sub>Ship consistently, deepen TypeScript and Flutter, and build in public.</sub></p>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+<br/>
+
+<h2 align="center">Let's build something people remember.</h2>
+
+<br/>
+
+| Platform | Handle | Link |
+|---|---|---|
+| Instagram | [@wtf.coder_](https://www.instagram.com/wtf.coder_) | Visit ↗ |
+| Discord | krishan_1919 | — |
+| X | [@krishancode](https://x.com/krishancode) | Visit ↗ |
+| GitHub | [jay1234-bot](https://github.com/jay1234-bot) | Visit ↗ |
+
+<br/>
+
+<p align="center">
+  <sub>The fastest way to reach me is Discord or Instagram.</sub>
+</p>
+
+<br/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A0A&height=58&text=DESIGNED%20AND%20BUILT%20BY%20KRISHAN&fontSize=15&fontColor=FFFFFF&fontAlignY=56&animation=fadeIn" width="100%" alt="Footer" />
+
+<br/>
+
+<p align="center">
+  <sub>© Krishan · Full-Stack &amp; App Developer</sub>
+</p>
+
+<!-- ============================================================ -->
+<!--  NOTES:                                                       -->
+<!--  1. Create .github/workflows/snake.yml to enable the snake.   -->
+<!--  2. Discord button uses your display username krishan_1919.   -->
+<!-- ============================================================ -->
