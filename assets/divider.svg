@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" width="1000" height="40" role="presentation">
+<defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#2563eb" stop-opacity="0"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></linearGradient>
+<filter id="gb" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect width="1000" height="40" fill="#fff"/>
+<rect x="40" y="19" width="920" height="2" rx="1" fill="#e2e8f0"/>
+<rect x="-240" y="19" width="240" height="2" fill="url(#gl)" filter="url(#gb)"><animate attributeName="x" from="-240" to="1000" dur="4.5s" repeatCount="indefinite"/></rect>
+<rect x="-240" y="19" width="240" height="2" fill="url(#gl)"><animate attributeName="x" from="-240" to="1000" dur="4.5s" repeatCount="indefinite"/></rect>
+<g transform="translate(500 20)"><g><animateTransform attributeName="transform" type="rotate" from="45" to="405" dur="9s" repeatCount="indefinite"/>
+<rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<circle r="2.6" fill="#7c3aed"><animate attributeName="r" values="2;3.4;2" dur="2s" repeatCount="indefinite"/></circle></g>
+</svg>

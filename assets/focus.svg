@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Focus areas">
+<title>What I do</title>
+<defs><filter id="cs" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2563eb" flood-opacity=".12"/></filter>
+<clipPath id="cl0"><rect x="20" y="20" width="300" height="300" rx="24"/></clipPath><linearGradient id="tb0" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#60a5fa"/></linearGradient><linearGradient id="sw0" x1="0" x2="1"><stop offset="0" stop-color="#2563eb" stop-opacity="0"/><stop offset=".5" stop-color="#2563eb" stop-opacity=".12"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
+<clipPath id="cl1"><rect x="350" y="20" width="300" height="300" rx="24"/></clipPath><linearGradient id="tb1" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#c084fc"/></linearGradient><linearGradient id="sw1" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity="0"/><stop offset=".5" stop-color="#7c3aed" stop-opacity=".12"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></linearGradient>
+<clipPath id="cl2"><rect x="680" y="20" width="300" height="300" rx="24"/></clipPath><linearGradient id="tb2" x1="0" x2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#67e8f9"/></linearGradient><linearGradient id="sw2" x1="0" x2="1"><stop offset="0" stop-color="#0891b2" stop-opacity="0"/><stop offset=".5" stop-color="#0891b2" stop-opacity=".12"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></linearGradient>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter></defs>
+<rect width="1000" height="340" fill="#fff"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0010;1" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.16 1 .3 1"/><animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0" keyTimes="0;0.0010;1" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.16 1 .3 1"/>
+<rect x="20" y="20" width="300" height="300" rx="24" fill="#fff" stroke="#e2e8f0" filter="url(#cs)"/>
+<g clip-path="url(#cl0)">
+<rect x="20" y="20" width="300" height="5" fill="url(#tb0)"/>
+<circle cx="270" cy="50" r="70" fill="#60a5fa" opacity=".35" filter="url(#bl)"><animate attributeName="cx" values="270;230;270" dur="6s" repeatCount="indefinite"/><animate attributeName="cy" values="50;90;50" dur="7s" repeatCount="indefinite"/></circle>
+<rect x="-140" y="0" width="90" height="360" fill="url(#sw0)" transform="skewX(-14)"><animate attributeName="x" keyTimes="0.00000;0.35000;1.00000" values="-140;-140;480" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
+</g>
+<circle cx="170" cy="98" r="48" fill="none" stroke="#60a5fa" stroke-width="1.6" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0 170 98" to="360 170 98" dur="16s" repeatCount="indefinite"/></circle>
+<circle cx="170" cy="98" r="37" fill="#eff6ff"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="0.0s" repeatCount="indefinite"/><g transform="translate(149 77) scale(1.3)"><rect x="3" y="5" width="26" height="22" rx="3.5" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 12h26" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="8.5" r="1" fill="#2563eb"/><circle cx="11" cy="8.5" r="1" fill="#2563eb"/><path d="M13 16l-4 3.5 4 3.5M19 16l4 3.5-4 3.5" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="170" y="186" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#0b1220">Frontend Craft</text>
+<text x="170" y="216" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#64748b">Pixel-perfect, responsive interfaces</text>
+<text x="170" y="240" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#64748b">with smooth, purposeful motion.</text>
+<rect x="54.4" y="268" width="40.8" height="28" rx="14" fill="#eff6ff"/><text x="74.8" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#2563eb">UI</text>
+<rect x="105.2" y="268" width="70.4" height="28" rx="14" fill="#eff6ff"/><text x="140.4" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#2563eb">Motion</text>
+<rect x="185.6" y="268" width="100.0" height="28" rx="14" fill="#eff6ff"/><text x="235.6" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#2563eb">Responsive</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2174;1" dur="1.15s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.16 1 .3 1"/><animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0" keyTimes="0;0.2174;1" dur="1.15s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.16 1 .3 1"/>
+<rect x="350" y="20" width="300" height="300" rx="24" fill="#fff" stroke="#e2e8f0" filter="url(#cs)"/>
+<g clip-path="url(#cl1)">
+<rect x="350" y="20" width="300" height="5" fill="url(#tb1)"/>
+<circle cx="600" cy="50" r="70" fill="#c084fc" opacity=".35" filter="url(#bl)"><animate attributeName="cx" values="600;560;600" dur="7s" repeatCount="indefinite"/><animate attributeName="cy" values="50;90;50" dur="8s" repeatCount="indefinite"/></circle>
+<rect x="190" y="0" width="90" height="360" fill="url(#sw1)" transform="skewX(-14)"><animate attributeName="x" keyTimes="0.00000;0.35000;1.00000" values="190;190;810" dur="6s" begin="1.3s" repeatCount="indefinite"/></rect>
+</g>
+<circle cx="500" cy="98" r="48" fill="none" stroke="#c084fc" stroke-width="1.6" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0 500 98" to="360 500 98" dur="19s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="98" r="37" fill="#f5f3ff"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="0.5s" repeatCount="indefinite"/><g transform="translate(479 77) scale(1.3)"><rect x="4" y="4" width="24" height="7.5" rx="2.5" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="12.5" width="24" height="7.5" rx="2.5" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="21" width="24" height="7.5" rx="2.5" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="7.7" r="1.2" fill="#7c3aed"/><circle cx="9" cy="16.2" r="1.2" fill="#7c3aed"/><circle cx="9" cy="24.7" r="1.2" fill="#7c3aed"/></g></g>
+<text x="500" y="186" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#0b1220">Backend Logic</text>
+<text x="500" y="216" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#64748b">Fast APIs, clean architecture and</text>
+<text x="500" y="240" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#64748b">data that stays beautifully organised.</text>
+<rect x="388.1" y="268" width="55.6" height="28" rx="14" fill="#f5f3ff"/><text x="415.9" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#7c3aed">APIs</text>
+<rect x="453.7" y="268" width="92.6" height="28" rx="14" fill="#f5f3ff"/><text x="500.0" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#7c3aed">Databases</text>
+<rect x="556.3" y="268" width="55.6" height="28" rx="14" fill="#f5f3ff"/><text x="584.1" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#7c3aed">Auth</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3571;1" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.16 1 .3 1"/><animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0" keyTimes="0;0.3571;1" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.16 1 .3 1"/>
+<rect x="680" y="20" width="300" height="300" rx="24" fill="#fff" stroke="#e2e8f0" filter="url(#cs)"/>
+<g clip-path="url(#cl2)">
+<rect x="680" y="20" width="300" height="5" fill="url(#tb2)"/>
+<circle cx="930" cy="50" r="70" fill="#67e8f9" opacity=".35" filter="url(#bl)"><animate attributeName="cx" values="930;890;930" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="50;90;50" dur="9s" repeatCount="indefinite"/></circle>
+<rect x="520" y="0" width="90" height="360" fill="url(#sw2)" transform="skewX(-14)"><animate attributeName="x" keyTimes="0.00000;0.35000;1.00000" values="520;520;1140" dur="6s" begin="2.6s" repeatCount="indefinite"/></rect>
+</g>
+<circle cx="830" cy="98" r="48" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0 830 98" to="360 830 98" dur="22s" repeatCount="indefinite"/></circle>
+<circle cx="830" cy="98" r="37" fill="#ecfeff"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="1.0s" repeatCount="indefinite"/><g transform="translate(809 77) scale(1.3)"><path d="M18 3L6 18h9l-2 11 13-16h-9z" fill="none" stroke="#0891b2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="830" y="186" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#0b1220">Automation &amp; Tools</text>
+<text x="830" y="216" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#64748b">Scripts, bots and workflows that</text>
+<text x="830" y="240" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#64748b">save hours every single week.</text>
+<rect x="736.6" y="268" width="55.6" height="28" rx="14" fill="#ecfeff"/><text x="764.4" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#0891b2">Bots</text>
+<rect x="802.2" y="268" width="48.2" height="28" rx="14" fill="#ecfeff"/><text x="826.3" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#0891b2">CLI</text>
+<rect x="860.4" y="268" width="63.0" height="28" rx="14" fill="#ecfeff"/><text x="891.9" y="286.5" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#0891b2">CI/CD</text>
+</g>
+</svg>
