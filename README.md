@@ -16,64 +16,60 @@
 
 <!-- ───────────────────────── ABOUT ───────────────────────── -->
 <img src="assets/section-about.svg" alt="A little about me" width="100%"/>
-
 <img src="assets/terminal.svg" alt="Animated terminal introducing Krishan" width="100%"/>
-
 <img src="assets/code-card.svg" alt="Krishan as a JavaScript object" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 <!-- ───────────────────────── FOCUS ───────────────────────── -->
 <img src="assets/section-focus.svg" alt="Focus areas" width="100%"/>
-
 <img src="assets/focus.svg" alt="Frontend craft, backend logic, automation and tools" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 <!-- ───────────────────────── PROCESS ───────────────────────── -->
 <img src="assets/section-workflow.svg" alt="How I build" width="100%"/>
-
 <img src="assets/workflow.svg" alt="Imagine, design, build, ship, improve" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 <!-- ───────────────────────── STACK ───────────────────────── -->
 <img src="assets/section-stack.svg" alt="Tools I work with" width="100%"/>
-
 <img src="assets/stack.svg" alt="Scrolling tech stack" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<!-- ───────────────────────── STATS ───────────────────────── -->
+<!-- ─────────────── LIVE ANALYTICS (self-hosted, auto-updated) ─────────────── -->
 <img src="assets/section-stats.svg" alt="GitHub in numbers" width="100%"/>
+<img src="assets/stats/profile-card.svg" alt="GitHub profile card" width="100%"/>
+<img src="assets/stats/stats.svg" alt="GitHub numbers" width="100%"/>
+<img src="assets/stats/languages.svg" alt="Most used languages" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=jay1234-bot&show_icons=true&hide_border=false&border_color=E2E8F0&border_radius=20&bg_color=FFFFFF&title_color=2563EB&icon_color=7C3AED&text_color=334155&ring_color=2563EB&include_all_commits=true&count_private=true&custom_title=Krishan%27s%20GitHub%20Stats" alt="GitHub stats" height="195"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay1234-bot&layout=compact&hide_border=false&border_color=E2E8F0&border_radius=20&bg_color=FFFFFF&title_color=2563EB&text_color=334155&langs_count=8&custom_title=Most%20Used%20Languages" alt="Top languages" height="195"/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-<br/>
+<img src="assets/section-achievements.svg" alt="Achievements" width="100%"/>
+<img src="assets/stats/achievements.svg" alt="Unlocked achievement badges" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=jay1234-bot&theme=default&background=FFFFFF&border=E2E8F0&border_radius=20&ring=2563EB&fire=7C3AED&currStreakNum=0B1220&currStreakLabel=2563EB&sideNums=0B1220&sideLabels=64748B&dates=94A3B8" alt="GitHub streak" width="80%"/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-<br/>
+<img src="assets/section-repos.svg" alt="Featured repositories" width="100%"/>
+<a href="https://github.com/jay1234-bot?tab=repositories"><img src="assets/stats/repos.svg" alt="Featured repositories" width="100%"/></a>
 
-<img src="https://github-profile-trophy.vercel.app/?username=jay1234-bot&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12&title.color=2563EB&rank.color=2563EB" alt="GitHub trophies" width="95%"/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jay1234-bot&bg_color=ffffff&color=2563eb&line=2563eb&point=7c3aed&area=true&area_color=2563eb&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="96%"/>
+<img src="assets/section-activity.svg" alt="A year of contributions" width="100%"/>
+<img src="assets/stats/heatmap.svg" alt="Contribution heatmap" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 <!-- ───────────────────────── SNAKE ───────────────────────── -->
-<img src="assets/section-snake.svg" alt="Contribution snake" width="100%"/>
+<img src="assets/section-snake.svg" alt="The contribution snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/snake.svg" alt="Contribution snake animation" width="100%"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/jay1234-bot/jay1234-bot/output/github-contribution-grid-snake.svg" width="96%"/>
-</picture>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-<br/><br/>
+<!-- ───────────────────────── CTA + FOOTER ───────────────────────── -->
+<a href="https://x.com/krishancode"><img src="assets/cta.svg" alt="Got an idea? Let's build it." width="100%"/></a>
 
 <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
 

@@ -565,6 +565,39 @@ def social(fname, label, handle, sub, c1, c2, icon):
     write(fname, s)
 
 
+
+# -------------------------------------------------------------------- CTA
+def cta():
+    W, H = 1000, 250
+    svg = f'''<svg {NS} viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Let’s build something together">
+<title>Let’s build something together</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BLUE}"/><stop offset=".55" stop-color="{VIOLET}"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<clipPath id="cp"><rect x="20" y="20" width="960" height="210" rx="28"/></clipPath>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+{shadow("sh", VIOLET, ".25", 14, 16)}
+</defs>
+<rect width="{W}" height="{H}" fill="#fff"/>
+<rect x="20" y="20" width="960" height="210" rx="28" fill="url(#g)" filter="url(#sh)"/>
+<g clip-path="url(#cp)">
+<circle cx="820" cy="40" r="120" fill="#fff" opacity=".18" filter="url(#bl)"><animate attributeName="cx" values="820;700;820" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="140" cy="220" r="110" fill="#fff" opacity=".14" filter="url(#bl)"><animate attributeName="cx" values="140;300;140" dur="10s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.5">
+<circle cx="880" cy="125" r="70"><animate attributeName="r" values="70;150" dur="4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".35;0" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="880" cy="125" r="70"><animate attributeName="r" values="70;150" dur="4s" begin="-2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".35;0" dur="4s" begin="-2s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="-160" y="0" width="90" height="260" fill="#fff" opacity=".16" transform="skewX(-18)"><animate attributeName="x" values="-160;1100" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+<text x="70" y="92" font-family="{SANS}" font-size="13" font-weight="800" letter-spacing="4" fill="#fff" opacity=".85">OPEN FOR COLLABORATION</text>
+<text x="70" y="148" font-family="{SANS}" font-size="44" font-weight="800" letter-spacing="-1" fill="#fff">Got an idea? Let’s build it.{entrance(0,1,16)}</text>
+<text x="72" y="182" font-family="{SANS}" font-size="17" fill="#fff" opacity=".9">My DMs are open on X and Instagram — say hello anytime.</text>
+<g transform="translate(790 125)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="2.4s" repeatCount="indefinite"/>
+<rect x="-90" y="-26" width="180" height="52" rx="26" fill="#fff"/>
+<text x="-14" y="6" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="800" fill="{VIOLET}">Say hello</text>
+<path d="M36 0h22M50 -7l8 7-8 7" fill="none" stroke="{VIOLET}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.4s" repeatCount="indefinite"/></path></g></g>
+</svg>'''
+    write("cta.svg", svg)
+
 # ----------------------------------------------------------------- FOOTER
 def footer():
     W, H = 1000, 320
@@ -618,8 +651,11 @@ if __name__ == "__main__":
         ("section-focus.svg", "WHAT I DO", "Focus areas"),
         ("section-workflow.svg", "PROCESS", "How I build"),
         ("section-stack.svg", "TECH STACK", "Tools I work with"),
-        ("section-stats.svg", "ANALYTICS", "GitHub in numbers"),
-        ("section-snake.svg", "ACTIVITY", "Contribution snake"),
+        ("section-stats.svg", "LIVE ANALYTICS", "GitHub in numbers"),
+        ("section-achievements.svg", "ACHIEVEMENTS", "Badges I’m unlocking"),
+        ("section-repos.svg", "PROJECTS", "Featured repositories"),
+        ("section-activity.svg", "ACTIVITY", "A year of contributions"),
+        ("section-snake.svg", "BONUS", "The contribution snake"),
     ]:
         section(fname, label, title)
     divider()
@@ -631,5 +667,6 @@ if __name__ == "__main__":
     social("card-instagram.svg", "Instagram", f"@{INSTAGRAM}", "Follow along the journey", "#dd2a7b", "#8134af", ICON_IG)
     social("card-x.svg", "X / Twitter", f"@{X_HANDLE}", "Thoughts, updates & dev talk", "#0f172a", "#475569", ICON_X)
     social("card-discord.svg", "Discord", DISCORD, "Say hi, let’s talk code", "#5865f2", "#7c3aed", ICON_DC)
+    cta()
     footer()
     print("assets written to", A)
