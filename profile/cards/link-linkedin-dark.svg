@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 92" width="280" height="92" role="img" aria-label="LinkedIn">
+  <title>LinkedIn</title>
+  <defs>
+    <style>
+      
+    @font-face {
+      font-family: 'JBMono';
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAPgAA8AAAAAB/wAAAOHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxaBmA/U1RBVF4AXBEICoQcgzkLGAABNgIkAywEIAWEPgcgG3oGyJ6FsXuixJpJ5Myvzu5ax8P3dv3/2qd7pu70eaBCyP2IbyD6kVg5hFicv19rb3cxCeXU7a+cS2UuJKwyhE5olErItFaRYP38LwMYOKcuyge0V9iB3sbXTBo/ijrtQDeIplul/oSn+UnK3JpIJYMeBxELUu6hsMYQP+0s0AkQQksICklsXhmEBVu8NFWCGyW0QYc9WQDOPO9otJ3DE2JTneTBHW0CQ34cfRw1hRt3Z6lgB9WUhHBDmXbE9bLSlWkbsGpx7GGI+SDRAu3wIVYuBPCqFebFv/+/R/FvTBoGu+/LD0lj0icY5lIIHRJ6ITAKftphwy2GI05GU6yr0DSAAo4UZVxP7AHxOgr2pxdbMFZ3AwiQUDjbQ0+7sBzookPStEIKY2Ri3kbG6Fe0n/W0+9ztHncV8LwQbbqCDPoAFW7EM+gH9AIghCS1CSHE4zs1+3bp36o69+mUIzeq6Kwqs9zIZWf7r/wg4oIP81Vznhuct0Quq6junv7ilqs+jLjgg+rK9zj//QH9nvzhVe+/TyeqyVe9OTS/997O05JNQOHvnL4sTXlr3rb9bktVReWHJr4ymvq+VBUXvHMkpaOufDku4GkvOf/FI+qPqbfUl973tPnE5StruG/VB88633sPmhVD5yF7iDj7/h2fOALbO/g8eo3Nu8TzOXcTtNkXBH2f8wtB2Vqwz2ja4608k9uP9UW+624fqpj9/pDb9OvBbhafnJMm2H5f2ONeEPazoVz/7sm6fO+5WvcTtx153zeHPdt4YegRX78edbvGNEbYhv8OVERMbd0YOv+nTp8f9HVAefnwDWxOzefXHPYGwMe4QlPVNS1twGaQJhYtPSWQppaPDxs6fe/z7N86iuIn+PSdR+9M63/y1s9/zfj/vfLG4l80JRD8Zk/5VIf477o+AmI5bdMQcARuFJXBLtMt4HuBHM861o+mAJsVErIrFaJs4UV/vtwwyB836eINbmG2V25pkj63YYAUp2kCgVTQSR9uqYs3uF11Uv1T3dyhtjCDzMVtIVMjlCrGyMDQVgJjK2ANGZnbSFuYW1ArYAzsTCFrFYy1jZGFOR4DDQM9vd3NK/J4ZsNAcUoIcIY3N50H1gYtLJ2sV9TPatddNE+JQKaLmemctSbGGJQ12W9na8glaxs8Mp7vt7W04aClNTCyNbRD0qAszGgDetWuG5AjQLf2DEAAAAA=) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+  
+      text { font-family: 'JBMono', 'Courier New', monospace; }
+      
+    @keyframes sqPop {
+      0% { opacity: 0; transform: scale(0.2); }
+      60% { opacity: 1; transform: scale(1.08); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .sq-pop {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqPop 0.5s cubic-bezier(.2,.8,.3,1.2) forwards;
+      animation-iteration-count: 1;
+    }
+    .card-loop { animation: cardCycle 10s ease-in-out infinite; }
+    @keyframes cardCycle {
+      0% { opacity: 1; }
+      88.00% { opacity: 1; }
+      92.00% { opacity: 0; }
+      98.00% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq-pop { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .card-loop { animation: none !important; opacity: 1 !important; }
+      * { animation-duration: 0.001s !important; animation-delay: 0s !important; }
+    }
+  
+    </style>
+    
+  </defs>
+  
+    <rect x="0" y="0" width="280" height="92" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.4"/>
+    <g class="card-loop">
+      <g class="sq-pop" style="animation-delay:0.1s" transform="translate(22, 31)">
+        <svg width="30" height="30" viewBox="0 0 24 24">
+          <path d="M4 4h16v16H4z M4 10h16 M10 10v10" fill="none" stroke="#FF5A5E" stroke-width="1.6"/>
+          <text x="12" y="16" font-size="9" text-anchor="middle" fill="#FF5A5E" font-weight="700">L</text>
+        </svg>
+      </g>
+      <text x="68" y="52" font-size="16" font-weight="700" fill="#FBF3EC" class="sq-pop" style="animation-delay:0.3s">LinkedIn</text>
+    </g>
+  
+</svg>

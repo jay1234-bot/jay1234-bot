@@ -1,0 +1,50 @@
+{
+  "github": {
+    "username": "jay1234-bot"
+  },
+  "name": "Krishan",
+  "role": "Full stack developer who builds cinematic sites",
+  "location": "Mumbai, India",
+  "photo": "profile/assets/photo.jpg",
+  "about": [
+    { "message": "i am building a saas software called classmaster", "date": "2026-12" },
+    { "message": "i am learning react", "date": "2026-10" },
+    { "message": "i made a music app like youtube music with no ads", "date": "2026-06" },
+    { "message": "i was so curious to go into tech i started in 2024", "date": "2024-01" }
+  ],
+  "stack": [
+    "nodejs", "react", "tailwindcss", "flutter", "nextdotjs", "python",
+    "git", "github", "firebase", "mongodb", "postgresql", "kotlin",
+    "javascript", "typescript", "html5", "css3"
+  ],
+  "projects": [
+    {
+      "name": "ClassMaster",
+      "description": "SaaS platform currently in development",
+      "language": "React",
+      "tags": ["saas", "in-progress"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "type": "instagram", "url": "https://instagram.com/wtf.coder_" },
+    { "label": "GitHub", "type": "github", "url": "https://github.com/jay1234-bot" },
+    { "label": "LinkedIn", "type": "linkedin", "url": "https://linkedin.com/in/jay1234-bot" },
+    { "label": "Email", "type": "gmail", "url": "mailto:k05170492@gmail.com" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

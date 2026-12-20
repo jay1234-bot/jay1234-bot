@@ -1,0 +1,18 @@
+{
+  "name": "jay1234-bot-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generates animated SVG profile cards and README.md",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node profile/dev/build-preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

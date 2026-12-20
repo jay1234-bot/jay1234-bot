@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 92" width="280" height="92" role="img" aria-label="Email">
+  <title>Email</title>
+  <defs>
+    <style>
+      
+    @font-face {
+      font-family: 'JBMono';
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAOwAA8AAAAAB4wAAANYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4ATBEICoNQgnwLFAABNgIkAyQEIAWEPgcgGx0GEdWbp8l+JGTnFBfZf72pe9EdOXier7P+3PcqmaRqjOoeyE3UiGlQqxFWklfgF5gAKIB/n//7qf/axPrhwHdGMx510eNRVNqAZhBNs0rAEoyyEe9tOpOInuHw8BDpEJGQ6NqVIEBzAEChEDSCCzeCACbd6Y6EhMXMxoMB4A+AACZjCEI577dzfCV5tARkthNtY4I/Aol+kpOfnIMHkAYDwGN3U6wYU2CohbIBF6hVaj4QLaNlKaNkBijwQpLCFUcFAbcJJVf/+/8r0P/KEBvZ9cEboPqptwEbF4LgQQHt0UAfVHl6RokAmSW+HGmF4KYrg1CAEkM2YBFyF9CsTnXdQia3BkAAUIDebBSZ3WACYOJBoQjFRya5/qBMToj/+j23fmwCIwTxpxVwL9qiGRqKNwOdgfZBKIOwArs372GZrfo3t1wtaA4wKmXOqtel8Q3L6qEvzFWvuptv6NKrX0OZYu6ecH3u6jdEzFXPaHhuiaVNaaEsWoRlXdHSjIYbloXl4pxtg49Zq4du6fIqsjG68aS56jgo5MSzV92UxlvW6hs0XE95e78T/fGAxAE62uEf77zk+TGxyfPmHB0/+uGEkTMHBC30hBXPmrcs1ze7an6mzKj7eFzYjMTpo+IODx05eNinzHHuNR11jFdXHMpHhPftHzr8u3nkdtMD59qnHIL6xQe5Y9pVDRrWeHu+EdN71aAxE2Jn7J21L/BB926fBu6P2Nf70wnn4YcMXhGQ2KOnExDg9OyRiOqHAbjxtNKx7QHmgBqsvbCJAGqcseHRmNbLWk35zaP1lwDvvDi49Zn+7Wc//zXx/1fGJv0vuFEACPw/m3HaYf23vgkCub1qPgsnUjBTdA56flMQ8BkCeOUyeZzHnZ9NowCLVWjE8ALX+VOJ0J13iaIlT4hmCpuIwQxJI66uMQL3oEAhgeYdrcYOGZBWNDf/qdYmOPm5vrzIEl9OZvK81Mz0jJKo1JKgIl9mXnFsfl7+UCc1vTTHVzQ3tag4Mz/PHjVs1MiRaLWHOFubaKnJUUGTy8tN7YXFwfkFlUU3Kk41jmBqz16QWsfJNKFIvFmpyVk6sxS8GflFIeOAnbSkwHSZNHx4eqZ7o9KkYcn5ucMLGh1+r2ugJun8qaNAAAA=) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+  
+      text { font-family: 'JBMono', 'Courier New', monospace; }
+      
+    @keyframes sqPop {
+      0% { opacity: 0; transform: scale(0.2); }
+      60% { opacity: 1; transform: scale(1.08); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .sq-pop {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqPop 0.5s cubic-bezier(.2,.8,.3,1.2) forwards;
+      animation-iteration-count: 1;
+    }
+    .card-loop { animation: cardCycle 10s ease-in-out infinite; }
+    @keyframes cardCycle {
+      0% { opacity: 1; }
+      88.00% { opacity: 1; }
+      92.00% { opacity: 0; }
+      98.00% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq-pop { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .card-loop { animation: none !important; opacity: 1 !important; }
+      * { animation-duration: 0.001s !important; animation-delay: 0s !important; }
+    }
+  
+    </style>
+    
+  </defs>
+  
+    <rect x="0" y="0" width="280" height="92" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.4"/>
+    <g class="card-loop">
+      <g class="sq-pop" style="animation-delay:0.1s" transform="translate(22, 31)">
+        <svg width="30" height="30" viewBox="0 0 24 24">
+          <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#FF5A5E" stroke="none" stroke-width="0"/>
+          
+        </svg>
+      </g>
+      <text x="68" y="52" font-size="16" font-weight="700" fill="#FBF3EC" class="sq-pop" style="animation-delay:0.3s">Email</text>
+    </g>
+  
+</svg>
