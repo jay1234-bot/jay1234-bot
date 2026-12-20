@@ -1,6 +1,6 @@
 // profile/lib/facegrid.js
 // Produces a 40x40 grid of intensity values (0..1, or null for "background/empty")
-// either from a real photo (via sharp: resize -> grayscale -> center-crop to square)
+// either from a real photo (cropped to a face-focused square, then grayscaled)
 // or, if none is supplied, a deterministic procedural placeholder face silhouette.
 import sharp from "sharp";
 import { existsSync } from "node:fs";
@@ -16,9 +16,15 @@ export async function buildFaceGrid(photoPath) {
 }
 
 async function fromPhoto(photoPath) {
-  // Resize to a square GRIDxGRID, grayscale, raw pixel buffer.
-  const { data, info } = await sharp(photoPath)
-    .resize(GRID, GRID, { fit: "cover", position: "attention" })
+  const image = sharp(photoPath);
+  const { width, height } = await image.metadata();
+  // Favor a close, slightly top-biased crop so the face fills the pixel grid.
+  const cropSize = Math.round(Math.min(width, height) * 0.44);
+  const cropLeft = Math.round((width - cropSize) / 2);
+  const cropTop = Math.round((height - cropSize) * 0.2);
+  const { data, info } = await image
+    .extract({ left: cropLeft, top: cropTop, width: cropSize, height: cropSize })
+    .resize(GRID, GRID)
     .grayscale()
     .raw()
     .toBuffer({ resolveWithObject: true });
@@ -29,12 +35,12 @@ async function fromPhoto(photoPath) {
     for (let col = 0; col < GRID; col++) {
       const idx = (row * GRID + col) * info.channels;
       const luma = data[idx] / 255; // 0 (black) .. 1 (white)
-      // Treat near-white, low-variance corners as "background" -> empty square.
-      r.push(luma > 0.92 ? null : 1 - luma); // invert: dark pixel -> high intensity
+      // Drop near-black background and blown-out highlights for a cleaner portrait.
+      r.push(luma < 0.08 || luma > 0.92 ? null : 1 - luma);
     }
     grid.push(r);
   }
-  return grid;
+  return { grid, isPlaceholder: false };
 }
 
 /** A generic oval face silhouette with eye/mouth shading, fully deterministic. */

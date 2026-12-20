@@ -9,7 +9,7 @@ const WIDTH = 1280, HEIGHT = 420;
 export async function buildHeaderCard({ theme, colors, config, photoPath }) {
   const text = `${config.name} ${config.github.username} ${config.role} ${config.location}`;
   const fontFace = await embedFontFace(text);
-  const { grid: faceGrid, isPlaceholder } = await buildFaceGrid(photoPath);
+  const { grid: faceGrid } = await buildFaceGrid(photoPath);
 
   // ---- Left: face grid ----
   const faceAreaX = 50, faceAreaY = 14, faceAreaSize = 380;
@@ -20,7 +20,6 @@ export async function buildHeaderCard({ theme, colors, config, photoPath }) {
   const shadesForTheme = theme === "dark" ? [...shades].reverse() : shades;
 
   let faceSquares = "";
-  let faceDelayIdx = 0;
   for (let row = 0; row < FACE_GRID_SIZE; row++) {
     for (let col = 0; col < FACE_GRID_SIZE; col++) {
       const v = faceGrid[row][col];
@@ -29,10 +28,7 @@ export async function buildHeaderCard({ theme, colors, config, photoPath }) {
       const fill = shadesForTheme[shadeIdx];
       const x = faceAreaX + col * faceCellStep;
       const y = faceAreaY + row * faceCellStep;
-      // Diagonal build order so the face resolves like a soft reveal, not a scanline.
-      const delay = ((row + col) / (FACE_GRID_SIZE * 2)) * 2.4;
-      faceSquares += square({ x, y, size: faceCellSize, fill, radius: 1.4, delay, animate: true });
-      faceDelayIdx++;
+      faceSquares += square({ x, y, size: faceCellSize, fill, radius: 1.4, animate: false });
     }
   }
 
@@ -84,10 +80,6 @@ export async function buildHeaderCard({ theme, colors, config, photoPath }) {
   `;
 
   const handle = `@${config.github.username}`;
-  const placeholderNote = isPlaceholder
-    ? `<text x="${faceAreaX}" y="${faceAreaY + faceAreaSize + 16}" font-size="11" fill="${colors.textSecondary}">Sample photo — drop a real one in profile/assets/photo.jpg</text>`
-    : "";
-
   const content = `
     <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="14" fill="${colors.card}" stroke="${colors.border}"/>
     <g class="card-loop">
@@ -99,7 +91,6 @@ export async function buildHeaderCard({ theme, colors, config, photoPath }) {
       <text x="${rightX}" y="${nameY + nameH + 46}" font-size="22" font-weight="700" fill="${colors.text}">${esc(config.role)}</text>
       <text x="${rightX}" y="${nameY + nameH + 76}" font-size="16" fill="${colors.textSecondary}">${esc(config.location)}</text>
     </g>
-    ${placeholderNote}
   `;
 
   const styles = `
