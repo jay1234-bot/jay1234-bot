@@ -87,7 +87,7 @@ export function loopStyles({ loopSeconds = 12, buildSeconds = 3 }) {
 
 /** Wraps inner SVG content in a full <svg> document with embedded font + styles. */
 export function svgDocument({ width, height, styles, fontFace, defs = "", content, title }) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(title || "")}">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(title || "")}">
   <title>${esc(title || "")}</title>
   <defs>
     <style>
@@ -99,6 +99,7 @@ export function svgDocument({ width, height, styles, fontFace, defs = "", conten
   </defs>
   ${content}
 </svg>`;
+  return svg.replace(/[ \t]+$/gm, "");
 }
 
 /** Linear interpolation between two hex colors (used for sweep / fade effects). */

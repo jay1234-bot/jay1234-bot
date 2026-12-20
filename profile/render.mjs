@@ -8,6 +8,8 @@ import { fileURLToPath } from "node:url";
 
 import { buildHeaderCard } from "./src/cards/header.mjs";
 import { buildAboutCard } from "./src/cards/about.mjs";
+import { buildFocusCard } from "./src/cards/focus.mjs";
+import { buildArcadeCard } from "./src/cards/arcade.mjs";
 import { buildStackCard } from "./src/cards/stack.mjs";
 import { buildStatsCard } from "./src/cards/stats.mjs";
 import { buildLanguagesCard } from "./src/cards/languages.mjs";
@@ -15,6 +17,7 @@ import { buildStreakCard } from "./src/cards/streak.mjs";
 import { buildProjectsHeadingCard, buildProjectCard } from "./src/cards/projects.mjs";
 import { buildLinkCard } from "./src/cards/links.mjs";
 import { buildFooterCard } from "./src/cards/footer.mjs";
+import { esc } from "./lib/grid.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -83,12 +86,14 @@ async function main() {
   }
 
   await renderBoth("header", { photoPath: existsSync(PHOTO_PATH) ? PHOTO_PATH : null }, buildHeaderCard);
+  await renderBoth("focus", {}, buildFocusCard);
   await renderBoth("about", {}, buildAboutCard);
   await renderBoth("stack", {}, buildStackCard);
   await renderBoth("stats", {}, buildStatsCard);
   await renderBoth("languages", {}, buildLanguagesCard);
   await renderBoth("streak", {}, buildStreakCard);
   await renderBoth("projects-heading", {}, buildProjectsHeadingCard);
+  await renderBoth("arcade", {}, buildArcadeCard);
   await renderBoth("footer", {}, buildFooterCard);
 
   // One card per project.
@@ -136,12 +141,12 @@ function buildReadme({ config, written, projectFiles, linkFiles }) {
   const quarter = (name, alt) => picture(base + name, alt, "23%");
 
   const projectsBlock = projectFiles.map(({ project, name }) => {
-    const href = project.url || "#";
-    return `<a href="${href}">\n  ${half(name, `${project.name} project card`)}\n</a>`;
+    const card = half(name, `${project.name} project card`);
+    return project.url ? `<a href="${esc(project.url)}">\n  ${card}\n</a>` : card;
   }).join("\n");
 
   const linksBlock = linkFiles.map(({ link, name }) =>
-    `<a href="${link.url}" target="_blank" rel="noopener noreferrer">\n  ${quarter(name, `${link.label} link`)}\n</a>`
+    `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">\n  ${quarter(name, `${link.label} link`)}\n</a>`
   ).join("\n");
 
   return `<div align="center">
@@ -149,6 +154,13 @@ function buildReadme({ config, written, projectFiles, linkFiles }) {
 ${full("header", `${config.name} — ${config.role}`)}
 
 </div>
+
+<p align="center">
+Full-stack developer in ${esc(config.location)}, building thoughtful web products and cinematic interfaces.<br>
+Currently building ${esc(config.projects[0].name)} and learning React.
+</p>
+
+${full("focus", "Current focus: ClassMaster, React, past projects and location")}
 
 ${full("about", "Recent activity, git-log style")}
 
@@ -161,11 +173,13 @@ ${half("languages", "Most used languages")}
 
 ${full("streak", "Contribution streak")}
 
-${full("projects-heading", "Projects")}
+${full("projects-heading", "Selected work")}
 
 <p align="center">
 ${projectsBlock}
 </p>
+
+${full("arcade", "Decorative pixel quest for building and shipping ClassMaster")}
 
 <p align="center">
 ${linksBlock}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 630 210" width="630" height="210" role="img" aria-label="Portfolio — project">
+  <title>Portfolio — project</title>
+  <defs>
+    <style>
+
+    @font-face {
+      font-family: 'JBMono';
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAdcAA8AAAAADiwAAAcDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkAbHhxaBmA/U1RBVF4AgQQRCAqPKIwWCzgAATYCJANsBCAFhD4HIBtbC1GUD9Iish8Jmds1mieliqo5VZJelts3U5kYRYiHf+5b972WFfeFoBOVdeKA8sATiWSbGfIR/kfvZj+boFmsJ1TUaEMhCaUmKRokyImo/51Xnonkfz7A/7+fq7ubN35oqIUoiUNM77tte6hmEQuZ5CHSxCwUojUqodGIhNRYdBP3FNGsBJ3pvxsLoA1AUkBkEIWFMawTampCS0tE6EcMoBejQkBJoCnuLuhQ12IDBQmg+B+QlDIc4vykW3DSGNAAceGbk1BvnpGEznEbGx4FCmJVkACzrwoC0k6XpIDWgRTkg3ABOMH+cYWSYAASNASlw6HHPYAfC1NL//zXjXNDlJcEPd/vI3fEW1iQQqvdjAA6SGCDuA8dNgkB+JvGRtqdVMTIwXGGRKRWHgbxh5K2na86oJk6GVItzSwjICTG/f6ADkkhCcuiQ5egIYYbZ5KpBXoLhw0z0gQ/OuVEu+eui8475KAD8ZL2h8BAUgr6X1pfLFRcnABAiABkfwCIAoABj8VMJKsEkRYZjenhxU8JgBTKJLUyNx4nRGqilQP0lFqbqe+nidIMzO+vTlRhEfsoB2XzYMeBXv2m7qTgit5eRM7v68Mre3qAmt9LregGYl4PXtmH8Lzubiz1ybyeoghSJocliuCkYB95RoWjpqDxql1BilNuH2PZV/QbGCfiK8+Oow7ZHAgKUfsMtxwr+xByGl7AvJeb4GfwHZDBMlKxCEFK3XtlzfV47EBYQiFqF1Wbz8f71G5tUBEjzxM1D96BSQrhrQig4WsA2UACSzGBD+be3ZJKnryFEV+DmsCA9XVil5tyUKCenupskMy7jc1WwDtzT9Iq8rdHM3YCzxnllEgCNX0x8L0adbKoj7pMYxyLZCdE9tIMsjG1wnQjgbKDkwOwsndaG6guRsz0KgFvf4qF55565+oAbk2mdtygVM+twPUIpaYviYwvxfHzMAbsx+7d56N3Xkz0YG8lvH1/+GAszx7tpYQdB/Sb9kW5Rq64g+bfxStvw7xbJbffnH7rTU/h/XejTVj1tcoP/o+wx8Wph/wHhUouUFzmZ5u4Mp90FY4TS0p9rGBiOJrmWFOziWOo0moSmFJ/d2HwvvV1bbisQjQqAvD1a9fnzV5P1zXUmOrq6fVQqGwYUljpVguVTWaLua6mMq+AvRVKaNJ3jGykyxxiERuYOAJcQgVjpKuZypL8QvZpOLFB3z66yVjpHlQMfyudYVdLa9hpP1FZ+sRQzGZxgqJuYpdTHB20zXANR8ycjyrqmE5zSdux/OLcgk92nhAqLk/cwpX7Qq8uThxMOIU0xmCgrZxpq8lqoQ1MVapAOCcOBqzkB4327xfDo7tqFyX4STRrn/CWMByJ8YvSWw1mq2mLyctsqGItzBamJ+Qq2UBpmd9cMcp8TFxg/oc+JugoZ9namrJfBgmK2kkdmU3xLGM11bBWNh7e2b2P3yeynU0N+/n9iap48UP+w93gfUuIR53/hqxdwcGuCcIw2sRUGBgr4wc7/3DBCV7SfZ0H8S1h64i9Hw29Jr2ZOHzvLyN/halF9emZ1sJvr/P9zSmOpLM8cBntnKyl/4ycgvn3XJKW1BU5ZYZW5kDXwZTHcbGfpBxqOJj6ieESrAdvhjB8NfE7BSz1uXJOvMmwAUSygkRjI9tCUg+2nWZZZgOTlNPVHENiBXgunpmTCxbWdoVGifvNeZ6OYoNlU8FZq5/2exVzidoZS1Ula6PkZjA2wxXa3OBtcQ4Z5UsWollTbXXVSb7tGLmBT9E2C142L6e8Oi31i95G3KFua6hr8nX4M9rFxj2C+7/sjNJPM1LmHmnELnVHc0NLwBGCYfVtzVbLTn7nTmHnO/w7FrNxCw/fX033Th+/L66IiVs3ZbyndjjMdKZ3VCxOD+l0C9KNix1Gw7vgDxsWt3jSw9Uz6a2JiVOba2ZC7rLkzvgEPjmZT4jvBCIDVAAggxiteiAMAAA7AJFLKuElCACICknuqZ8bRK3xVwVJfgEA8ParIzvg/Lde/HTVf92SDeQ/AGRA/NaYH6ohOYeE/11LSaODtljCBYIJJeACLzQAW9SuGvtHtUGEhJmcSAGMBUGtjCH1J/EB/wIYxzUY4xLZPu5WQgAtK5BQWQng5Y8yDYnzThpB41kayWhDmkSeIWlSMVpSZXKk5EEAbfoZkjlMpO0LUJ9ZBxRwNtZoQWM0miRolOHCnAYbbqhhJmky2CScCYKGG2OiVmONMVY+3mBDTTZK0AQOg00w0XDsu5KUKFCiWDFdT9JLSBpJEGl9sTj06qNrE19xuMVY40w34RSpvcpFMU5ia8HgSewZd5gA4ghcDlMxazKIw9ryBC45a048ybgarlYYVgw1HEU8HSEFwpd9vsIVFlp4ug3ZSEFiMViJsgIA) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+      text { font-family: 'JBMono', 'Courier New', monospace; }
+      undefined
+    </style>
+
+  </defs>
+
+    <rect x="0" y="0" width="630" height="210" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
+    <rect x="39" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="54" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="84" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/><rect x="114" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="144" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/><rect x="174" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/><rect x="189" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="219" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="234" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="279" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="324" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="354" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="399" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="414" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="444" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="459" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/><rect x="474" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="489" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/><rect x="549" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/><rect x="564" y="24" width="9" height="9" rx="2" ry="2" fill="#5A0D12" class=""/><rect x="594" y="24" width="9" height="9" rx="2" ry="2" fill="#9A1218" class=""/>
+    <text x="24" y="70" font-size="22" font-weight="700" fill="#FBF3EC">Portfolio</text>
+    <circle cx="28" cy="94" r="5" fill="#FF5A5E"/>
+    <text x="40" y="99" font-size="13" fill="#A98F8B">CSS</text>
+    <text x="24" y="128" font-size="14" fill="#FBF3EC">A cinematic home for selected work</text>
+
+      <g>
+        <rect x="24" y="162" width="78.8" height="26" rx="6" fill="#2E1A1C"/>
+        <text x="63.4" y="180" text-anchor="middle" font-size="12" fill="#A98F8B">portfolio</text>
+      </g>
+
+      <g>
+        <rect x="76.8" y="162" width="42.8" height="26" rx="6" fill="#2E1A1C"/>
+        <text x="98.19999999999999" y="180" text-anchor="middle" font-size="12" fill="#A98F8B">live</text>
+      </g>
+
+
+</svg>

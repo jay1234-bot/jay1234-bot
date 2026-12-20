@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 630 210" width="630" height="210" role="img" aria-label="Echo-Music — project">
+  <title>Echo-Music — project</title>
+  <defs>
+    <style>
+
+    @font-face {
+      font-family: 'JBMono';
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAoYAA8AAAAAFHQAAAm9AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjobHhyHGgZgP1NUQVReAIEMEQgKlFyPXAtSAAE2AiQDgSAEIAWEPgcgG5cQIxE2i3KamuwvDmxj6UFXggoFoBGGczcmKnknwUfzJw83+vaHoLJ1ybAHFd3K5x83/fteglYVlorJaBKgBt3SVJcVr9GjU5Fv3q9ulOd57mv3vdlpxNa8vBNg3I7j6edEAu14FGC4E82M6dk4NGZEDOOGGYHZ8PHfXL/9D7CP3IQ1TVrOFQDcJMoZ9c9ji7YwtF87BAckgfQk0N+v/b7uwcwT+Q6JIUEktb2L3jVE72K6PERtumiKIh4ZGskioRESX0r5KcR/v5/67iCQsXEsXIjnRpO0/cpvvwQIIBgAAJQGoUZoaRF6ekSIEESYMESESES0WAQB6CVLRq4a7Z3QYgGYng4AAtCrNowaTk7dexaOI1Q8ci3bOOittJpCgexMHz2jCxG9n/CNIhQl4+woQyWeQy9EmAjR4iVKNqM/9ZO+1qle271dX4mKWn4wCfib5pO8lntyfRRih1LveQGwvMmtLtpuJa9OPAIgjlqqUSApxYw+o+mqCSO9H0F630LAYBP3PDUc1z2IJsVeDo1KO5/Ol7qjaIK1BHo5FSe7aunCMQDSWlCFpYYA4kaCfDETKwCxvVrG03jdSDGGVpqAEXKCAlJWvkOGYjkNIzvnFWQgS1SKE0oVH2AVgCiAW6XrSVKkOf84yrAUYJS348i+F80Hu1UGGTFNPxIeL61QOUQkomnqkVDncAjSUBy9nWUsiRXD2R0AwRhMQBAg/qEjQa7eo9M2UuIV0H1OAXR9Kh7gvDRFRbWLTtI6ZOCgqd2IOp6Fgh2MGjU1iLAbtQrTlqindy9D6aOIyJcKQDFLMrKgGysQEOL922Rhq5C9VEBf2gvAJvcnNygND1DQuUcnDm29BPAQzqLRf0cAvnjyOZDX/zcBuqLvADgqBKFFAdEYQDr6PDS8kAD4H9qPkTAQaolyUQANS/YCuQHIB4ApZtF3Hcj08JkAlZieBRJaspYKiX+On9fjFBBYtek0xyC/SQssOgk4+dVBPYaNmf83c9968+xON7veJRddcN65iDsGb3LSUjsbJLUSmInyPYB4QBFFBNCkC0fm2LCq4RbeDIAkQhGLjTeFdhFs0IYZguJCjc/TEnTRsfqs2MjQ+NCYgkhWPKdWy4bp1GFhIaw6WMcmszo1V5VgTGBMNFFsaKc/mfWvGrxhCtGBcR0OL9Sdu/zeWVWHR9xrCgGqhlgH3x+PCq9wmMQDtwVz5yC9dVS0YbhU54fXFOA1Fgcl+VX0hCosx+5J6/0yi/PS8E05Iw8VIfGCFByFVwvFKoxsO/ixpsqU8/OzS6AXq3JaxjJVm/iCAXPMt433ZWgMj7DsDzB2e5ZXfJMQ0fBWZdusgVsY800lQSsJ+rvghQtn9Dpv0W2lFCzLwi6QyYOwRxcFZicfJTViipiA41yTEV1o8wiHEhY82o6ohOHrkfUl67RYJd0CIB51m03KEiDARwU7D1JvsWINaz9vAjeorctuF77loKENqd9CA6RhBbvh2sqEqDdUG4bNYVJSLIQOINKkH64oRVxMZEvftH5xkd0879Og5kuVjm0xz7iYEtrCNKYtG8r6eurYsLGRVjv7WF3qlKXCFBI3XOAkWhaDDMV5WXsFenn1SeqxyFS7okIXhjKGYkxiIDqxS/n5hmpSwgxFvQxTc95f1sNis8k2l57nee8/cjNHKXSJGeeF1zZ6k4bR//zffvq3AYoefn+/iRAydfHRdLwrOVm9uQCevi7Ktk+y27MZmwz712LbtzcZi/nA3qZvFr/Tq8tXTegW6keqFo26Fo826gY181XzSnSY3jb5G/mpbZiOePcpx16a4ri4T6Z2kUN7WxH4V9fj67W3+Xq6rrVlT1SXCNk/LCraxgUdPa4xT+fyXj/hV39S2ci3N5TOulpQklf4GWw6y0aDi/iVd5SzZCXjLNxo7vCNuc45vQiTbTWCmT/MB6yp4q2mw6bNUaQTvSUVTuGwWOGIXld0LRigPUo6X11dZxVNR0xWc101X5Om0J4FAwjSyf1jznMu31iHZaPRyZCVZ5V3FD9xGTZmtFU39MaiXN1/d+TpBHdZubMhk17uiMj6w3+ig/d0VwiCZWb5b/2K1rJQymo1CLzVNFOwCga8d3BWPusS2lubz8nnZgQbXB/LH59C3zuKgbT/77V2eAZ65yvDdSa+spq38k50yY+uv1ZmX2syxMzZotoetTy3cN1Dvaw9bXtueXUbf77jQurjyUmfpV5svpD2WfXtqRfRl6n4eyI/cDBvmqcRXSXlTmG/WO5gvJgJ4BAOCOXObsLsOkHg9/OeUlcrIgsFmHvbok8u3GDp8I66zjXkz5VKqs0HC1ekfOmfNbz7dby5pko4sd7NMJHZ6z3U3GfvGRx1pCgJgslSW+PAG0nUVMupYTalT8jPrahNT/vqjZYgKWRWc2OrQ3Jmzna1nFbmBHIyyz7PTF1zuSWoN0SyNdvd3V7k6lzzJj1OxWlqsFTxDIspuYxnwSQuHs2uXL+uEjvqEi8h36dnpKMiHaFx3f2SC8DjpCkJvZ1mZeUF6cIS3AC1T0hPLNGKJ5rxa+r9P2SeMFseaL77m5EnA49Ljz8VQH942jcZ32TpFr9IvwiH9q2/yPwyExmpQarfvnvaUNoKaXnZ8vLDBlR9lFaxhZODzemG5WR3pZnD3Xy4+1vpm+Ht581vCkgPSsqkLXr70pGl3sGF7yZGlEckGg0flUcm2j7imYBfGn46UPbQtFQmDZLU9Ce7BE/ak15hPE5tPJCz/hj50mLt2bSwCO2p7dvcabvnBeZw5l/4dcbXWfC9m7Nye91o0owBrr6rPj+Tt6YV5u7cnjeayPUYVZHSy5w1HXlbU9oNRjklRTYa2gmDrhAKUMtcckeoYCjQBfSM0bEMIrrhORsf4hddYfW/axnmKwDe/bx8HG7/9dIvf/vja+P9o/+AGgUABL6P0tk3g8FhzxKIu5rdXigHKIV+sEMVpIEAfWjXXPVFVORCmJAUhEvMToNAucG/7xkABoErGf9dBBLMmNsy/v8VmBPZf5sZlwYIRAA+/zYABJCdKeNup5773RgUEGQ7BhnrANznL/Alkr3nS4V6wZdRb78vK9+gr0oiu49artRQBAgWO43tI4OEVenqP3M49ADZhDEe41os5DHKz6fHAL8hwxZqNWAh0XwefuMWaDNh3IQCsgFDFhnlMV+3AfMt4DepnFKFipSIMehpnIyCG04gdXKtRHWjj9TGP+JQswmTlpnvIjdXoVhRTmcBBiYwZyqZH5IRs+CjUsEiJMNFYb6VkN2nsPD7mdYqeihD/EZso/Eq5Nv2uYpGmG+RuxU5GHeP6QGlYiIAAA==) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+      text { font-family: 'JBMono', 'Courier New', monospace; }
+      undefined
+    </style>
+
+  </defs>
+
+    <rect x="0" y="0" width="630" height="210" rx="14" fill="#FBF3EC" stroke="#EAD3CC"/>
+    <rect x="24" y="24" width="9" height="9" rx="2" ry="2" fill="#F7C6BF" class=""/><rect x="84" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="99" y="24" width="9" height="9" rx="2" ry="2" fill="#F7C6BF" class=""/><rect x="129" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="144" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="174" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="249" y="24" width="9" height="9" rx="2" ry="2" fill="#F7C6BF" class=""/><rect x="279" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="294" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="309" y="24" width="9" height="9" rx="2" ry="2" fill="#F7C6BF" class=""/><rect x="339" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="369" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="414" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="429" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="444" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/><rect x="459" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="489" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="504" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="564" y="24" width="9" height="9" rx="2" ry="2" fill="#F7C6BF" class=""/><rect x="579" y="24" width="9" height="9" rx="2" ry="2" fill="#F7C6BF" class=""/><rect x="594" y="24" width="9" height="9" rx="2" ry="2" fill="#F08A80" class=""/><rect x="609" y="24" width="9" height="9" rx="2" ry="2" fill="#E1141A" class=""/>
+    <text x="24" y="70" font-size="22" font-weight="700" fill="#1E0B0C">Echo-Music</text>
+    <circle cx="28" cy="94" r="5" fill="#9A0B10"/>
+    <text x="40" y="99" font-size="13" fill="#7A5E5A">Music app</text>
+    <text x="24" y="128" font-size="14" fill="#1E0B0C">A free, ad-free YouTube Music-inspired app</text>
+
+      <g>
+        <rect x="24" y="162" width="50" height="26" rx="6" fill="#EAD3CC"/>
+        <text x="49" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A">music</text>
+      </g>
+
+      <g>
+        <rect x="76.8" y="162" width="42.8" height="26" rx="6" fill="#EAD3CC"/>
+        <text x="98.19999999999999" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A">free</text>
+      </g>
+
+
+</svg>

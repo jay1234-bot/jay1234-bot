@@ -65,10 +65,24 @@ export function getIcon(key) {
     const exportName = exportNameFor(slug);
     const icon = si[exportName];
     if (icon && icon.path) {
-      return { label: LABELS[key] || icon.title, path: icon.path, viewBox: "0 0 24 24", found: true, stroke: false };
+      return {
+        label: LABELS[key] || icon.title,
+        path: icon.path,
+        viewBox: "0 0 24 24",
+        color: `#${icon.hex}`,
+        found: true,
+        stroke: false,
+      };
     }
   }
-  return { label: LABELS[key] || key, path: fallbackLinePath(), viewBox: "0 0 24 24", found: false, stroke: true };
+  return {
+    label: LABELS[key] || key,
+    path: fallbackLinePath(),
+    viewBox: "0 0 24 24",
+    color: null,
+    found: false,
+    stroke: true,
+  };
 }
 
 /**

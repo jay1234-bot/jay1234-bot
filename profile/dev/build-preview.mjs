@@ -22,29 +22,34 @@ async function img(name, alt, widthPercent) {
   return `<img src="${await dataUri(name)}" alt="${alt}" style="width:${widthPercent}%;display:inline-block;vertical-align:top;" />`;
 }
 
-async function buildSection(theme) {
+function slugify(value) {
+  return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+}
+
+async function buildSection(theme, config) {
   const suffix = `-${theme}.svg`;
   const row2 = `<div>${await img(`stats${suffix}`, "stats", 49)}<span style="display:inline-block;width:2%"></span>${await img(`languages${suffix}`, "languages", 49)}</div>`;
-  const links = ["instagram", "github", "linkedin", "email"];
-  let linksRow = `<div>`;
-  for (let i = 0; i < links.length; i++) {
-    linksRow += await img(`link-${links[i]}${suffix}`, links[i], 23);
-    if (i < links.length - 1) linksRow += `<span style="display:inline-block;width:2.6%"></span>`;
-  }
-  linksRow += `</div>`;
+  const projectCards = await Promise.all(config.projects.map(project =>
+    img(`project-${slugify(project.name)}${suffix}`, project.name, 100)
+  ));
+  const links = await Promise.all(config.links.map(link =>
+    img(`link-${slugify(link.label)}${suffix}`, link.label, 23)
+  ));
 
   return `
     <section style="max-width:1012px;margin:0 auto 60px auto;padding:24px;border-radius:16px;background:${theme === "dark" ? "#0d1117" : "#ffffff"};">
       <h2 style="font-family:sans-serif;color:${theme === "dark" ? "#e6edf3" : "#1f2328"};">${theme === "dark" ? "Dark" : "Light"} theme</h2>
       <div style="display:flex;flex-direction:column;gap:18px;">
         <div>${await img(`header${suffix}`, "header", 100)}</div>
+        <div>${await img(`focus${suffix}`, "current focus", 100)}</div>
         <div>${await img(`about${suffix}`, "about", 100)}</div>
         <div>${await img(`stack${suffix}`, "stack", 100)}</div>
         ${row2}
         <div>${await img(`streak${suffix}`, "streak", 100)}</div>
         <div>${await img(`projects-heading${suffix}`, "projects heading", 100)}</div>
-        <div>${await img(`project-classmaster${suffix}`, "ClassMaster project", 49)}</div>
-        ${linksRow}
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;">${projectCards.join("")}</div>
+        <div>${await img(`arcade${suffix}`, "pixel quest", 100)}</div>
+        <div style="display:flex;justify-content:space-between;">${links.join("")}</div>
         <div>${await img(`footer${suffix}`, "footer", 100)}</div>
       </div>
     </section>
@@ -55,8 +60,9 @@ async function main() {
   const files = await readdir(CARDS_DIR);
   if (!files.length) throw new Error("No cards found in profile/cards — run `npm run render` first.");
 
-  const light = await buildSection("light");
-  const dark = await buildSection("dark");
+  const config = JSON.parse(await readFile(path.join(ROOT, "profile", "config.json"), "utf8"));
+  const light = await buildSection("light", config);
+  const dark = await buildSection("dark", config);
 
   const html = `<!doctype html>
 <html lang="en">
@@ -72,7 +78,7 @@ async function main() {
 </head>
 <body>
   <h1>jay1234-bot README card preview</h1>
-  <p class="note">Each card loops (build → hold → clear → build again) every 10–14s — give it a moment. This mirrors GitHub's ~1012px README content width.</p>
+  <p class="note">Animated cards cycle; all cards retain their content without animation. Preview width mirrors GitHub's ~1012px README.</p>
   ${light}
   ${dark}
 </body>

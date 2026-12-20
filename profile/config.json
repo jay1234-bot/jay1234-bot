@@ -7,22 +7,56 @@
   "location": "Mumbai, India",
   "photo": "profile/assets/photo.jpg",
   "about": [
-    { "message": "i am building a saas software called classmaster", "date": "2026-12" },
-    { "message": "i am learning react", "date": "2026-10" },
-    { "message": "i made a music app like youtube music with no ads", "date": "2026-06" },
-    { "message": "i was so curious to go into tech i started in 2024", "date": "2024-01" }
+    { "message": "Building ClassMaster, a SaaS product", "date": "2026-12" },
+    { "message": "Learning React and modern front-end patterns", "date": "2026-10" },
+    { "message": "Created a free, ad-free YouTube Music-inspired app", "date": "2026-06" },
+    { "message": "Started learning to code", "date": "2024-01" }
   ],
-  "stack": [
-    "nodejs", "react", "tailwindcss", "flutter", "nextdotjs", "python",
-    "git", "github", "firebase", "mongodb", "postgresql", "kotlin",
-    "javascript", "typescript", "html5", "css3"
+  "focus": [
+    { "label": "BUILDING NOW", "title": "ClassMaster", "description": "A SaaS product in active development." },
+    { "label": "LEARNING", "title": "React", "description": "Learning through hands-on projects." },
+    { "label": "ALSO BUILT", "title": "Echo-Music", "description": "Free, ad-free music player." },
+    { "label": "BASED IN", "title": "Mumbai, India", "description": "Building for the web from India." }
   ],
+  "stackGroups": [
+    { "label": "UI & FRONTEND", "items": ["javascript", "typescript", "react", "nextdotjs", "tailwindcss", "html5", "css3"] },
+    { "label": "BACKEND & DATA", "items": ["nodejs", "python", "firebase", "mongodb", "postgresql"] },
+    { "label": "MOBILE & TOOLS", "items": ["flutter", "kotlin", "git", "github"] }
+  ],
+  "quest": {
+    "title": "Build and ship ClassMaster",
+    "description": "Small iterations. Useful software. Better experiences.",
+    "steps": ["PLAN", "BUILD", "SHIP"],
+    "activeStep": "BUILD"
+  },
   "projects": [
     {
       "name": "ClassMaster",
-      "description": "SaaS platform currently in development",
-      "language": "React",
-      "tags": ["saas", "in-progress"]
+      "description": "A SaaS product in active development",
+      "language": "TypeScript",
+      "tags": ["saas", "in-progress"],
+      "url": "https://classmasterweb.vercel.app"
+    },
+    {
+      "name": "Echo-Music",
+      "description": "A free, ad-free YouTube Music-inspired app",
+      "language": "Music app",
+      "tags": ["music", "free"],
+      "url": "https://github.com/jay1234-bot/Echo-Music"
+    },
+    {
+      "name": "Portfolio",
+      "description": "A cinematic home for selected work",
+      "language": "CSS",
+      "tags": ["portfolio", "live"],
+      "url": "https://krishan-vert.vercel.app"
+    },
+    {
+      "name": "RequestX",
+      "description": "An API request logging and management tool",
+      "language": "JavaScript",
+      "tags": ["api", "developer-tool"],
+      "url": "https://github.com/jay1234-bot/requestx"
     }
   ],
   "links": [

@@ -8,6 +8,17 @@
 
 </div>
 
+<p align="center">
+Full-stack developer in Mumbai, India, building thoughtful web products and cinematic interfaces.<br>
+Currently building ClassMaster and learning React.
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/focus-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/focus-light.svg">
+  <img src="profile/cards/focus-light.svg" alt="Current focus: ClassMaster, React, past projects and location" width="100%">
+</picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
@@ -42,18 +53,45 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
-  <img src="profile/cards/projects-heading-light.svg" alt="Projects" width="100%">
+  <img src="profile/cards/projects-heading-light.svg" alt="Selected work" width="100%">
 </picture>
 
 <p align="center">
-<a href="#">
+<a href="https://classmasterweb.vercel.app">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-classmaster-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-classmaster-light.svg">
   <img src="profile/cards/project-classmaster-light.svg" alt="ClassMaster project card" width="49%">
 </picture>
 </a>
+<a href="https://github.com/jay1234-bot/Echo-Music">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-echo-music-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-echo-music-light.svg">
+  <img src="profile/cards/project-echo-music-light.svg" alt="Echo-Music project card" width="49%">
+</picture>
+</a>
+<a href="https://krishan-vert.vercel.app">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-portfolio-light.svg">
+  <img src="profile/cards/project-portfolio-light.svg" alt="Portfolio project card" width="49%">
+</picture>
+</a>
+<a href="https://github.com/jay1234-bot/requestx">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-requestx-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-requestx-light.svg">
+  <img src="profile/cards/project-requestx-light.svg" alt="RequestX project card" width="49%">
+</picture>
+</a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/arcade-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/arcade-light.svg">
+  <img src="profile/cards/arcade-light.svg" alt="Decorative pixel quest for building and shipping ClassMaster" width="100%">
+</picture>
 
 <p align="center">
 <a href="https://instagram.com/wtf.coder_" target="_blank" rel="noopener noreferrer">

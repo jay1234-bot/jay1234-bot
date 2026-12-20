@@ -1,63 +1,61 @@
 // profile/cards/stack.mjs
-import { svgDocument, loopStyles, esc } from "../../lib/grid.js";
+import { svgDocument, esc } from "../../lib/grid.js";
 import { embedFontFace } from "../../lib/font.js";
 import { getIcon } from "../../lib/icons.js";
 
-const WIDTH = 1280;
-const COLS = 8;
-const MARGIN_X = 30, TOP = 70, GAP = 14, TILE_H = 128, BOTTOM = 26;
+const WIDTH = 1280, HEIGHT = 334;
+const ROW_X = 198, ROW_TOP = 62, ROW_STEP = 88, ROW_H = 70;
+
+function readableIconColor(icon, theme, colors) {
+  const color = icon.color || colors.squares[4];
+  if (theme !== "dark" || !icon.color) return color;
+
+  const channels = color.slice(1).match(/.{2}/g).map(value => parseInt(value, 16));
+  const luminance = channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722;
+  return luminance < 72 ? colors.text : color;
+}
 
 export async function buildStackCard({ theme, colors, config }) {
-  const items = config.stack.slice(0, 16).map(getIcon);
-  const rows = Math.ceil(items.length / COLS);
-  const height = TOP + rows * TILE_H + (rows - 1) * GAP + BOTTOM;
-  const tileW = (WIDTH - MARGIN_X * 2 - (COLS - 1) * GAP) / COLS;
+  const groups = config.stackGroups;
+  const items = groups.flatMap(group => group.items.map(getIcon));
+  const fontFace = await embedFontFace(
+    `Toolkit ${items.length} tools ${groups.map(g => `${g.label} ${g.items.map(key => getIcon(key).label).join(" ")}`).join(" ")}`
+  );
+  const gap = 10;
 
-  const fontFace = await embedFontFace("Stack " + items.map(i => i.label).join(" "));
-
-  let tiles = "";
-  items.forEach((icon, i) => {
-    const col = i % COLS, row = Math.floor(i / COLS);
-    const x = MARGIN_X + col * (tileW + GAP);
-    const y = TOP + row * (TILE_H + GAP);
-    const delay = i * 0.18;
-    const iconSize = 40;
-    const iconFill = icon.found ? colors.squares[4] : "none";
-    const iconStroke = icon.found ? "none" : colors.squares[4];
-
-    tiles += `
-      <g class="tile-flip" style="animation-delay:${delay.toFixed(3)}s; transform-origin: ${(x + tileW / 2).toFixed(1)}px ${(y + TILE_H / 2).toFixed(1)}px;">
-        <rect x="${x}" y="${y}" width="${tileW}" height="${TILE_H}" rx="10" fill="${colors.card}" stroke="${colors.border}" stroke-width="1.4"/>
-        <g transform="translate(${(x + tileW / 2 - iconSize / 2).toFixed(1)}, ${(y + 22).toFixed(1)})">
-          <svg width="${iconSize}" height="${iconSize}" viewBox="${icon.viewBox}">
-            <path d="${icon.path}" fill="${iconFill}" stroke="${iconStroke}" stroke-width="${icon.found ? 0 : 1.4}" />
-            ${!icon.found ? `<text x="12" y="16" font-size="9" text-anchor="middle" fill="${colors.squares[4]}" font-weight="700">${esc(icon.label[0])}</text>` : ""}
+  const rows = groups.map((group, rowIndex) => {
+    const y = ROW_TOP + rowIndex * ROW_STEP;
+    const icons = group.items.map(getIcon);
+    const tileW = (WIDTH - ROW_X - 26 - (icons.length - 1) * gap) / icons.length;
+    const tiles = icons.map((icon, index) => {
+      const x = ROW_X + index * (tileW + gap);
+      const iconColor = readableIconColor(icon, theme, colors);
+      return `
+        <g>
+          <rect x="${x}" y="${y}" width="${tileW}" height="${ROW_H}" rx="10" fill="${colors.card}" stroke="${colors.border}" stroke-width="1.2"/>
+          <rect x="${x + 12}" y="${y + 20}" width="30" height="30" rx="8" fill="${colors.border}" opacity="0.5"/>
+          <svg x="${x + 17}" y="${y + 25}" width="20" height="20" viewBox="${icon.viewBox}">
+            <path d="${icon.path}" fill="${icon.found ? iconColor : "none"}" stroke="${icon.found ? "none" : iconColor}" stroke-width="${icon.found ? 0 : 1.5}"/>
+            ${!icon.found ? `<text x="12" y="16" font-size="9" text-anchor="middle" fill="${iconColor}" font-weight="700">${esc(icon.label[0])}</text>` : ""}
           </svg>
+          <text x="${x + 52}" y="${y + 41}" font-size="13" fill="${colors.text}">${esc(icon.label)}</text>
         </g>
-        <text x="${x + tileW / 2}" y="${y + TILE_H - 16}" font-size="13" text-anchor="middle" fill="${colors.text}">${esc(icon.label)}</text>
-      </g>
+      `;
+    }).join("");
+
+    return `
+      <text x="30" y="${y + 30}" font-size="12" font-weight="700" letter-spacing="1" fill="${colors.textSecondary}">${esc(group.label)}</text>
+      <rect x="30" y="${y + 42}" width="34" height="3" rx="1.5" fill="${colors.squares[3]}"/>
+      ${tiles}
     `;
-  });
+  }).join("");
 
   const content = `
-    <rect x="0" y="0" width="${WIDTH}" height="${height}" rx="14" fill="${colors.card}" stroke="${colors.border}"/>
-    <g class="card-loop">
-      <text x="30" y="42" font-size="18" font-weight="700" fill="${colors.text}">Stack</text>
-      ${tiles}
-    </g>
+    <rect x="0" y="0" width="${WIDTH}" height="${HEIGHT}" rx="14" fill="${colors.card}" stroke="${colors.border}"/>
+    <text x="30" y="38" font-size="19" font-weight="700" fill="${colors.text}">Toolkit</text>
+    <text x="${WIDTH - 30}" y="38" font-size="12" text-anchor="end" fill="${colors.textSecondary}">${items.length} tools · grouped by focus</text>
+    ${rows}
   `;
 
-  const buildDur = items.length * 0.18 + 0.8;
-  const styles = `
-    ${loopStyles({ loopSeconds: Math.max(12, buildDur + 9), buildSeconds: buildDur })}
-    @keyframes tileFlip {
-      0% { opacity: 0; transform: scaleY(0) rotateX(60deg); }
-      60% { opacity: 1; transform: scaleY(1.06); }
-      100% { opacity: 1; transform: scaleY(1) rotateX(0); }
-    }
-    .tile-flip { opacity: 0; transform-box: fill-box; animation: tileFlip 0.6s cubic-bezier(.2,.7,.3,1.1) forwards; }
-    @media (prefers-reduced-motion: reduce) { .tile-flip { animation: none !important; opacity: 1 !important; transform: none !important; } }
-  `;
-
-  return svgDocument({ width: WIDTH, height, styles, fontFace, content, title: "Stack" });
+  return svgDocument({ width: WIDTH, height: HEIGHT, fontFace, content, title: "Toolkit — technologies and tools" });
 }

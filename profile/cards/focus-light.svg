@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 252" width="1280" height="252" role="img" aria-label="Now — current focus">
+  <title>Now — current focus</title>
+  <defs>
+    <style>
+
+    @font-face {
+      font-family: 'JBMono';
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+      text { font-family: 'JBMono', 'Courier New', monospace; }
+      undefined
+    </style>
+
+  </defs>
+
+    <rect x="0" y="0" width="1280" height="252" rx="14" fill="#FBF3EC" stroke="#EAD3CC"/>
+    <text x="30" y="38" font-size="19" font-weight="700" fill="#1E0B0C">Now</text>
+    <text x="1250" y="38" text-anchor="end" font-size="12" fill="#7A5E5A">A few things in motion</text>
+
+      <g>
+        <rect x="30" y="62" width="294.5" height="130" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+        <rect x="46" y="80" width="8" height="8" rx="2" fill="#E1141A"/>
+        <text x="62" y="89" font-size="11" font-weight="700" letter-spacing="1" fill="#7A5E5A">BUILDING NOW</text>
+        <text x="46" y="127" font-size="21" font-weight="700" fill="#1E0B0C">ClassMaster</text>
+        <text x="46" y="153" font-size="12" fill="#7A5E5A">A SaaS product in active development.</text>
+        <rect x="46" y="170" width="26" height="4" rx="2" fill="#F7C6BF"/>
+      </g>
+
+      <g>
+        <rect x="338.5" y="62" width="294.5" height="130" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+        <rect x="354.5" y="80" width="8" height="8" rx="2" fill="#E1141A"/>
+        <text x="370.5" y="89" font-size="11" font-weight="700" letter-spacing="1" fill="#7A5E5A">LEARNING</text>
+        <text x="354.5" y="127" font-size="21" font-weight="700" fill="#1E0B0C">React</text>
+        <text x="354.5" y="153" font-size="12" fill="#7A5E5A">Learning through hands-on projects.</text>
+        <rect x="354.5" y="170" width="26" height="4" rx="2" fill="#F08A80"/>
+      </g>
+
+      <g>
+        <rect x="647" y="62" width="294.5" height="130" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+        <rect x="663" y="80" width="8" height="8" rx="2" fill="#E1141A"/>
+        <text x="679" y="89" font-size="11" font-weight="700" letter-spacing="1" fill="#7A5E5A">ALSO BUILT</text>
+        <text x="663" y="127" font-size="21" font-weight="700" fill="#1E0B0C">Echo-Music</text>
+        <text x="663" y="153" font-size="12" fill="#7A5E5A">Free, ad-free music player.</text>
+        <rect x="663" y="170" width="26" height="4" rx="2" fill="#E1141A"/>
+      </g>
+
+      <g>
+        <rect x="955.5" y="62" width="294.5" height="130" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+        <rect x="971.5" y="80" width="8" height="8" rx="2" fill="#E1141A"/>
+        <text x="987.5" y="89" font-size="11" font-weight="700" letter-spacing="1" fill="#7A5E5A">BASED IN</text>
+        <text x="971.5" y="127" font-size="21" font-weight="700" fill="#1E0B0C">Mumbai, India</text>
+        <text x="971.5" y="153" font-size="12" fill="#7A5E5A">Building for the web from India.</text>
+        <rect x="971.5" y="170" width="26" height="4" rx="2" fill="#9A0B10"/>
+      </g>
+
+
+      <g>
+        <rect x="974" y="218" width="78" height="22" rx="11" fill="#EAD3CC"/>
+        <text x="1013" y="233" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.5" fill="#7A5E5A">BUILD</text>
+      </g>
+
+      <g>
+        <rect x="1066" y="218" width="78" height="22" rx="11" fill="#EAD3CC"/>
+        <text x="1105" y="233" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.5" fill="#7A5E5A">LEARN</text>
+      </g>
+
+      <g>
+        <rect x="1158" y="218" width="78" height="22" rx="11" fill="#EAD3CC"/>
+        <text x="1197" y="233" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.5" fill="#7A5E5A">SHIP</text>
+      </g>
+
+
+</svg>

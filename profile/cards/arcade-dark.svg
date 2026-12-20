@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 238" width="1280" height="238" role="img" aria-label="Pixel quest — Build and ship ClassMaster">
+  <title>Pixel quest — Build and ship ClassMaster</title>
+  <defs>
+    <style>
+
+    @font-face {
+      font-family: 'JBMono';
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+      text { font-family: 'JBMono', 'Courier New', monospace; }
+      undefined
+    </style>
+
+  </defs>
+
+    <rect x="0" y="0" width="1280" height="238" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
+    <text x="30" y="38" font-size="19" font-weight="700" fill="#FBF3EC">Pixel quest</text>
+    <text x="1250" y="38" text-anchor="end" font-size="12" fill="#A98F8B">SIDE QUEST / 001</text>
+
+    <rect x="30" y="62" width="166" height="146" rx="12" fill="#2E1A1C" opacity="0.45"/>
+    <path d="M8 43C13 19 18 14 32 14h17l11 9h16l11-9h16c14 0 19 5 24 29l8 32c3 12-11 18-19 8l-16-19H41L25 83C17 93 3 87 5 75z"
+      transform="translate(42 89)" fill="#5A0D12" stroke="#FF5A5E" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M58 120v18m-9-9h18" stroke="#FF5A5E" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="158" cy="122" r="5" fill="#FF5A5E"/>
+    <circle cx="174" cy="138" r="5" fill="#E1141A"/>
+
+    <text x="228" y="91" font-size="11" font-weight="700" letter-spacing="1.2" fill="#A98F8B">CURRENT QUEST</text>
+    <text x="228" y="128" font-size="23" font-weight="700" fill="#FBF3EC">Build and ship ClassMaster</text>
+    <text x="228" y="155" font-size="13" fill="#A98F8B">Small iterations. Useful software. Better experiences.</text>
+
+      <rect x="228" y="187" width="80" height="24" rx="12" fill="#2E1A1C"/>
+      <text x="268" y="203" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.4" fill="#A98F8B">SAAS</text>
+
+      <rect x="322" y="187" width="82" height="24" rx="12" fill="#2E1A1C"/>
+      <text x="363" y="203" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.4" fill="#A98F8B">REACT</text>
+
+      <rect x="418" y="187" width="112" height="24" rx="12" fill="#2E1A1C"/>
+      <text x="474" y="203" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.4" fill="#A98F8B">FULL STACK</text>
+
+
+    <text x="790" y="91" font-size="11" font-weight="700" letter-spacing="1.2" fill="#A98F8B">BUILD LOOP</text>
+
+      <line x1="906" y1="150" x2="924" y2="150" stroke="#2E1A1C" stroke-width="3" stroke-linecap="round"/>
+      <rect x="790" y="132" width="116" height="38" rx="10" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+      <text x="848" y="156" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.6" fill="#A98F8B">PLAN</text>
+
+      <line x1="1048" y1="150" x2="1066" y2="150" stroke="#2E1A1C" stroke-width="3" stroke-linecap="round"/>
+      <rect x="932" y="132" width="116" height="38" rx="10" fill="#FF5A5E" stroke="#FF5A5E" stroke-width="1.2"/>
+      <text x="990" y="156" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.6" fill="#140A0B">BUILD</text>
+
+
+      <rect x="1074" y="132" width="116" height="38" rx="10" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+      <text x="1132" y="156" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.6" fill="#A98F8B">SHIP</text>
+
+    <text x="790" y="194" font-size="12" fill="#A98F8B">Currently in the build phase</text>
+
+</svg>
